@@ -1,0 +1,2 @@
+Este es un archivo para usar de prueba con git
+Esta es la priemr verison de este archivo
